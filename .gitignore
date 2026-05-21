@@ -10,7 +10,7 @@ __pycache__/
 models/checkpoints/
 *.pt
 *.bin
-
+*.safesensors
 # Dataset artifacts
 data/raw/
 *.csv
