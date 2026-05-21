@@ -1,0 +1,32 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model outputs
+models/checkpoints/
+*.pt
+*.bin
+
+# Dataset artifacts
+data/raw/
+*.csv
+*.parquet
+
+# Logs
+logs/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Claude / AI tooling
+.claude/
+
+# Env variables
+.env
